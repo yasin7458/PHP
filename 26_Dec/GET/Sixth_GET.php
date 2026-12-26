@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reverse Array</title>
+</head>
+<body>
+
+<form>
+
+    <table border="2">
+
+        <tr>
+            <td>Value 1 :</td>
+            <td><input type="text" name="n1"></td>
+        </tr>
+
+        <tr>
+            <td>Value 2 :</td>
+            <td><input type="text" name="n2"></td>
+        </tr>
+
+        <tr>
+            <td>Value 3 :</td>
+            <td><input type="text" name="n3"></td>
+        </tr>
+
+        <tr>
+            <td>Value 4 :</td>
+            <td><input type="text" name="n4"></td>
+        </tr>
+
+        <tr>
+            <td>Value 5 :</td>
+            <td><input type="text" name="n5"></td>
+        </tr>
+
+        <tr>
+            <td colspan="2" align="center">
+                <input type="submit" name="submit" value="Submit">
+            </td>
+        </tr>
+
+    </table>
+
+</form>
+
+<?php
+
+if (!empty($_GET['submit'])) {
+    $num = array(
+        !empty($_GET['n1']) ? $_GET['n1'] : 0,
+        !empty($_GET['n2']) ? $_GET['n2'] : 0,
+        !empty($_GET['n3']) ? $_GET['n3'] : 0,
+        !empty($_GET['n4']) ? $_GET['n4'] : 0,
+        !empty($_GET['n5']) ? $_GET['n5'] : 0,
+    );
+
+    echo 'The Reverse Order Is : ';
+
+    for ($i = count($num) - 1; $i >= 0; $i--) {
+        echo $num[$i] . '&nbsp;';
+    }
+}
+
+?>
+
+</body>
+</html>
