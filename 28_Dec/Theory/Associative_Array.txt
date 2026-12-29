@@ -1,0 +1,44 @@
+Associative Array : 
+                    - key and value pair me data mention developer ko karna padta hai.
+
+Example : 
+            $data = array("name" => "Yashin" , "age" => 23 , "DOB" => 2002);
+            
+How To Access => $data["key nu name lakhavanu."];
+
+How To Access All Data In This Associative Array : 
+        - use ForEach Loop.
+        - as = Alias
+
+        foreach($data as $x = $y){
+            echo "$x = $y <br>";
+        }
+
+
+
+<?php 
+
+// $data = array("name" => "Yashin" , "age" => 20,"DOB" => 2007);
+
+// echo "Name : " . $data["name"] . "<br>";
+// echo "Age : " . $data["age"] . "<br>";
+// echo "DOB : " . $data["DOB"];
+
+// echo "<pre>";
+
+// foreach ($data as $x => $y) {
+//     echo "$x : $y <br>";
+// }
+
+// Example : 
+
+// $record = array("cname" => "honda" ,"5" => 1975 , "founder" => "Soichiro" , 250 , 5000);
+
+// print_r($record);
+
+// foreach ($record as $x => $y) {
+//     echo "$x : $y <br>";
+// }
+
+
+// ?>
