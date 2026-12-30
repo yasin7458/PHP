@@ -1,0 +1,136 @@
+Multidimentional Array : 
+
+1. Indexed Multidimentional Array : 
+
+Ex;
+    $data = array(array(10,20,30),array(40,50,60),array(70.80,90));
+
+=> How To Access Multidimentional Array : 
+    echo $data[0][1];
+
+2. Multi Assoiated Array : 
+
+Examples;
+
+    <?php
+
+echo '<pre>';
+
+// -----------------  INDEXED MULTIDIMENTIONAL ARRAY -----------------
+
+// $data = array(array(10,20,30),array(40,50,60),array(70,80,90));
+
+// =====================================================
+// Data Print Simple Indexing Method :-
+// =====================================================
+
+// echo "First Array Data :  <br>";
+
+// echo "Data 1 : " . $data[0][0] . "<br>";
+// echo "Data 2 : " . $data[0][1] . "<br>";
+// echo "Data 3 : " . $data[0][2] . "<br>";
+
+// echo "<br><br>Second Array Data :  <br>";
+
+// echo "Data 1 : " . $data[1][0] . "<br>";
+// echo "Data 2 : " . $data[1][1] . "<br>";
+// echo "Data 3 : " . $data[1][2] . "<br>";
+
+// echo "<br><br>Third Array Data :  <br>";
+
+// echo "Data 1 : " . $data[2][0] . "<br>";
+// echo "Data 2 : " . $data[2][1] . "<br>";
+// echo "Data 3 : " . $data[2][2] . "<br>";
+
+// =====================================================
+// Data Access Using Nested For Loop :-
+// =====================================================
+
+// echo "Idexed Multidimentional Array : ";
+
+// for ($i=0; $i < count($data) ; $i++) {
+    //     for ($j=0; $j < count($data[$i]) ; $j++) {
+//         echo $data[$i][$j] . "&nbsp;";
+//     }
+// }
+
+// =====================================================
+// Twisted Question :
+// =====================================================
+
+// $data = array(array(10, 20, 30), array(40, 50, 60), array(70, 80, 90), 100, 450);
+
+// echo 'Idexed Multidimentional Array : ';
+
+// for ($i = 0; $i < count($data); $i++) {
+    //     if (is_array($data[$i])) {
+        //         for ($j = 0; $j < count($data[$i]); $j++) {
+            //             echo $data[$i][$j] . '&nbsp;';
+            //         }
+            //     }
+//     else{
+//         echo "<br>" . $data[$i];
+//     }
+// }
+
+// -----------------  ASSOIATED MULTIDIMENTIONAL ARRAY -----------------
+
+$record = array("fruit" => array("Apple"=>80,"Banana"=>70,"Mango"=>90,"Guavava"=>100,"Graps"=>150),"car" => array("GT-18"=>100,"BMW"=>110,"ROLLS-ROYAL"=>450,"THAR"=>40,"SCORPIO"=>78),"bike" => array("GT-650"=>85,"RX-135"=>65,"Ninja H10r"=>74,"GSX-750"=>54,"MT-15"=>59));
+
+// echo "All Fruits Data : <br><br>";
+
+// echo "Apple Quantity : ". $record['fruit']['Apple'] . "<br>";
+// echo "Banana Quantity : ". $record['fruit']['Banana'] . "<br>";
+// echo "Mango Quantity : ". $record['fruit']['Mango'] . "<br>";
+// echo "Guavava Quantity : ". $record['fruit']['Guavava'] . "<br>";
+// echo "Graps Quantity : ". $record['fruit']['Graps'] . "<br>";
+
+// echo "<br><br> All Cars Data : <br><br>";
+
+// echo "GT-18 Quantity : ". $record['car']['GT-18'] . "<br>";
+// echo "BMW Quantity : ". $record['car']['BMW'] . "<br>";
+// echo "ROLLS-ROYAL Quantity : ". $record['car']['ROLLS-ROYAL'] . "<br>";
+// echo "THAR Quantity : ". $record['car']['THAR'] . "<br>";
+// echo "SCORPIO Quantity : ". $record['car']['SCORPIO'] . "<br>";
+
+// echo "<br><br> All Bikes Data : <br><br>";
+
+// echo "GT-650 Quantity : ". $record['bike']['GT-650'] . "<br>";
+// echo "RX-135 Quantity : ". $record['bike']['RX-135'] . "<br>";
+// echo "Ninja H10r Quantity : ". $record['bike']['Ninja H10r'] . "<br>";
+// echo "Gsx-750 Quantity : ". $record['bike']['GSX-750'] . "<br>";
+// echo "MT-15 Quantity : ". $record['bike']['MT-15'] . "<br>";
+
+
+// foreach ($record as $key => $value) {
+//     echo "<br>$key  Data : <br><br>";
+//     foreach ($value as $key1 => $value1) {
+//         echo "$key1 : $value1" . "<br>";
+//     }
+// }
+
+<?php 
+
+// Indexed Array 3 Student That Have 5 Days Attendance :- 
+
+$students = array(array('p','p','p','p','a'),array('p','p','p','p','p'),array('a','a','a','a','p'));
+
+for ($i=0; $i <count($students) ; $i++) { 
+    $pc = 0;
+    $ac = 0;
+
+    for ($j=0; $j < count($students[$i]); $j++) { 
+        if($students[$i][$j] === "p"){
+            $pc++;
+        }
+        if($students[$i][$j] === "a"){
+            $ac++;
+        }
+    }
+
+    echo "<br>$i Students Attendence <br><br>";
+    echo "Present : $pc<br>";
+    echo "Absent : $ac<br>";
+}
+
+?>
